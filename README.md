@@ -76,12 +76,3 @@ python manage.py runserver
 Visit **[http://127.0.0.1:8000/](http://127.0.0.1:8000/)** in your browser!
 
 ---
-
-## 📄 Resume Bullet Points (Copy & Paste)
-
-If you are putting this project on your resume, here are high-impact bullet points you can use:
-
-*   **Designed and implemented** a high-performance Hybrid Movie Recommendation System using Django, Pandas, and Scikit-Learn, combining Content-Based Filtering (TF-IDF & Cosine Similarity) and Collaborative Filtering.
-*   **Integrated external TMDB REST APIs** to cache and serve live movie metadata, including synopsis details, runtimes, and user ratings, reducing API roundtrip latency.
-*   **Engineered an adaptive, responsive front-end dashboard** featuring custom slider controls for weights ($w_c$ vs $w_{col}$), dynamic search history chains, and custom accordion sidebar drawers.
-*   **Optimized model memory footprint** by capping inactive layout overflows and resolving grid responsiveness across laptop, tablet, and mobile breakpoints.
