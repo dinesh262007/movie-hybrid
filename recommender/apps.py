@@ -13,9 +13,10 @@ class RecommenderConfig(AppConfig):
     similarity_scores = None
 
     def ready(self):
-        # Only load pickles if running server (prevents double loading or loading during migrations/tests)
+        # Avoid loading models during setup commands like migrations, collectstatic, check, or testing
         import sys
-        if 'runserver' in sys.argv:
+        nopass_commands = ['migrate', 'makemigrations', 'collectstatic', 'test', 'check']
+        if not any(cmd in sys.argv for cmd in nopass_commands):
             print("--- LOADING RECOMMENDATION MODELS ---")
             base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
             
