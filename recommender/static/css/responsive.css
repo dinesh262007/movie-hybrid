@@ -1,0 +1,137 @@
+/* Desktop layout adaptation when sidebar drawer is open */
+@media (min-width: 1025px) {
+    #sidebar.open ~ .main-content, #sidebar.open ~ .footer {
+        padding-left: calc(340px + 2rem);
+    }
+    #sidebar.open ~ .navbar {
+        left: 340px;
+    }
+}
+
+/* Tablet adaptive layouts */
+@media (max-width: 1024px) {
+    .main-content {
+        padding: 96px 1.5rem 3rem 1.5rem;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .featured-content {
+        gap: 1.75rem;
+    }
+
+    #movie_grid, .trending-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile phone adaptive layouts */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 1.25rem;
+    }
+    
+    .logo {
+        font-size: 1.3rem;
+    }
+    
+    .main-content {
+        padding: 90px 1rem 2.5rem 1rem;
+    }
+    
+    .hero {
+        padding: 2.5rem 0.75rem 2rem 0.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 1.75rem;
+    }
+    
+    .search-container {
+        flex-direction: column;
+        border-radius: 18px;
+        padding: 8px;
+        gap: 0.5rem;
+    }
+    
+    .search-container input {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.95rem;
+    }
+    
+    .search-container button {
+        width: 100%;
+        padding: 0.8rem 0;
+        border-radius: 12px;
+    }
+    
+    .featured-card {
+        padding: 1.25rem;
+    }
+    
+    .featured-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .featured-poster {
+        max-width: 160px;
+        margin: 0 auto;
+    }
+    
+    .featured-details h2 {
+        font-size: 1.75rem;
+    }
+    
+    .spotlight-badge {
+        align-self: center;
+    }
+    
+    .featured-match-info {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .featured-match-bar-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    #movie_grid, .trending-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+    
+    .card-info {
+        padding: 0.9rem;
+    }
+    
+    .card-title {
+        font-size: 0.92rem;
+        height: 2.5rem;
+    }
+
+    .footer {
+        padding: 2.5rem 1rem;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-badges {
+        justify-content: center;
+    }
+}

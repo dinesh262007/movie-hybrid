@@ -1,0 +1,7 @@
+Django>=5.0
+numpy
+pandas
+requests
+scikit-learn
+nltk
+gunicorn
