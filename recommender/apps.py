@@ -1,5 +1,6 @@
 import pickle
 import os
+import gzip
 from django.apps import AppConfig
 
 class RecommenderConfig(AppConfig):
@@ -21,7 +22,8 @@ class RecommenderConfig(AppConfig):
             base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
             
             RecommenderConfig.new_df = pickle.load(open(os.path.join(base_dir, 'movie_list.pkl'), 'rb'))
-            RecommenderConfig.similarity = pickle.load(open(os.path.join(base_dir, 'similarity.pkl'), 'rb'))
+            with gzip.open(os.path.join(base_dir, 'similarity.pkl.gz'), 'rb') as f:
+                RecommenderConfig.similarity = pickle.load(f)
             RecommenderConfig.pt = pickle.load(open(os.path.join(base_dir, 'pt.pkl'), 'rb'))
             RecommenderConfig.similarity_scores = pickle.load(open(os.path.join(base_dir, 'similarity_scores.pkl'), 'rb'))
             print("--- MODELS LOADED SUCCESSFULLY ---")
